@@ -6,22 +6,24 @@
 
 ## 🧑‍💻 Sobre mim
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** pelo SENAC. Estou focado em conquistar minha primeira oportunidade como desenvolvedor, construindo projetos reais com as tecnologias mais atuais do mercado.
+Sou graduado em **Análise e Desenvolvimento de Sistemas** pelo SENAC (colação de grau concluída) e estou em transição de carreira para a área de tecnologia. Com uma enorme vontade de resolver problemas reais através do código.
 
-Busco uma vaga de **Estágio ou Júnior em Desenvolvimento Full Stack**, onde eu possa aplicar meus conhecimentos, evoluir tecnicamente e gerar valor para o time.
+Meu foco atual é o desenvolvimento web. Construí uma base sólida através de certificações em **JavaScript/TypeScript, React, Next.js, Node.js, Python e SQL**, e tenho aplicado esse conhecimento na construção de projetos práticos, que você pode conferir no meu GitHub.
+
+Busco uma oportunidade de posição **Júnior em Desenvolvimento Full Stack**, onde eu possa aplicar meus conhecimentos, colaborar com a equipe e evoluir tecnicamente.
 
 ---
 
 ## 🎯 Objetivo
 
-Estágio ou vaga Júnior em Desenvolvimento Full Stack.
+Vaga Júnior em Desenvolvimento Full Stack.
 
 ---
 
 ## 🏆 Formação e Certificações
 
 ### 🎓 Formação Acadêmica
-- Análise e Desenvolvimento de Sistemas — SENAC
+- Análise e Desenvolvimento de Sistemas — SENAC (Concluído)
 
 ### 📜 Certificados (Udemy)
 | Curso | Nível |
